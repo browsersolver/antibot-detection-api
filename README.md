@@ -14,7 +14,7 @@ Use it to plan scraping projects, route URLs to the right tier and audit the pro
 
 | Endpoint | Request | Credits |
 |---|---|---|
-| [Antibot Detection API](#antibot-detection-api) | `GET /v1/website/antibot` | 1 |
+| [Antibot Detection API](#antibot-detection-api) | `GET /v1/website/antibot` | 100 |
 
 ## Table of contents
 
@@ -44,7 +44,7 @@ pip install requests        # Python
 
 Single-pass scan that names the bot-protection vendor in front of a URL so you can choose the right BrowserSolver fetch tier next.
 
-`GET https://api.browsersolver.com/v1/website/antibot` · **1 credit per request** · [API reference](https://app.browsersolver.com/openapi)
+`GET https://api.browsersolver.com/v1/website/antibot` · **100 credits per request** · [API reference](https://app.browsersolver.com/openapi)
 
 ### Request parameters
 
@@ -180,7 +180,7 @@ Create an account on [BrowserSolver](https://app.browsersolver.com/register), co
 
 ### How much does a request cost?
 
-Credits per call: `/v1/website/antibot` **1**. See [BrowserSolver pricing](https://www.browsersolver.com/pricing).
+Credits per call: `/v1/website/antibot` **100**. See [BrowserSolver pricing](https://www.browsersolver.com/pricing).
 
 ### Can I pass a bare domain?
 
