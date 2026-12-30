@@ -1,10 +1,10 @@
 <p align="center">
-  <a href="https://www.browsersolver.com"><img src="images/banner.png" alt="Antibot Detection API by BrowserSolver" width="100%"></a>
+  <a href="https://www.browsersolver.com?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=antibot-detection-api"><img src="images/banner.png" alt="Antibot Detection API by BrowserSolver" width="100%"></a>
 </p>
 
 # Antibot Detection API
 
-[![Discord](https://img.shields.io/badge/Discord-Join%20the%20community-5865F2?logo=discord&logoColor=white)](https://discord.gg/CFj3ph8aHU) [![Get API key](https://img.shields.io/badge/BrowserSolver-Get%20an%20API%20key-111827)](https://app.browsersolver.com/register) [![API docs](https://img.shields.io/badge/Docs-API%20reference-0EA5E9)](https://app.browsersolver.com/openapi) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![Discord](https://img.shields.io/badge/Discord-Join%20the%20community-5865F2?logo=discord&logoColor=white)](https://discord.gg/CFj3ph8aHU) [![Get API key](https://img.shields.io/badge/BrowserSolver-Get%20an%20API%20key-111827)](https://app.browsersolver.com/register?utm_source=github&utm_medium=referral&utm_campaign=antibot-detection-api) [![API docs](https://img.shields.io/badge/Docs-API%20reference-0EA5E9)](https://app.browsersolver.com/openapi) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 The **BrowserSolver Antibot Detection API** runs a single-pass scan that names the bot-protection vendor in front of a URL, so you can pick the right fetch tier before scraping.
 
@@ -30,7 +30,7 @@ Use it to plan scraping projects, route URLs to the right tier and audit the pro
 
 ## How it works
 
-1. **Create a BrowserSolver account** and copy your API key from the [dashboard](https://app.browsersolver.com/register).
+1. **Create a BrowserSolver account** and copy your API key from the [dashboard](https://app.browsersolver.com/register?utm_source=github&utm_medium=referral&utm_campaign=antibot-detection-api).
 2. **Call `https://api.browsersolver.com`** with the header `x-api-key: YOUR_API_KEY`.
 3. **Use the result** in your app — no infrastructure to run.
 
@@ -176,11 +176,11 @@ Ready-to-run examples live in [`examples/`](examples); each reads your key from 
 
 ### How do I authenticate?
 
-Create an account on [BrowserSolver](https://app.browsersolver.com/register), copy your API key and send it in the `x-api-key` header of every request to `https://api.browsersolver.com`.
+Create an account on [BrowserSolver](https://app.browsersolver.com/register?utm_source=github&utm_medium=referral&utm_campaign=antibot-detection-api), copy your API key and send it in the `x-api-key` header of every request to `https://api.browsersolver.com`.
 
 ### How much does a request cost?
 
-Credits per call: `/v1/website/antibot` **100**. See [BrowserSolver pricing](https://www.browsersolver.com/pricing).
+Credits per call: `/v1/website/antibot` **100**. See [BrowserSolver pricing](https://www.browsersolver.com/pricing?utm_source=github&utm_medium=referral&utm_campaign=antibot-detection-api).
 
 ### Can I pass a bare domain?
 
@@ -223,17 +223,17 @@ Use BrowserSolver from your own language with a typed client:
 
 - 💬 Join the [Discord](https://discord.gg/CFj3ph8aHU) to ask questions and share what you build.
 - 📚 Read the [API reference](https://app.browsersolver.com/openapi).
-- 🔑 [Get your API key](https://app.browsersolver.com/register).
+- 🔑 [Get your API key](https://app.browsersolver.com/register?utm_source=github&utm_medium=referral&utm_campaign=antibot-detection-api).
 
 ---
 
 <p align="center">
-  <a href="https://www.browsersolver.com">
+  <a href="https://www.browsersolver.com?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=antibot-detection-api">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="images/logo-dark.svg">
       <img src="images/logo.svg" alt="BrowserSolver" height="28">
     </picture>
   </a>
   <br>
-  <sub>Built by <a href="https://www.browsersolver.com">BrowserSolver</a>. Examples are released under the MIT license.</sub>
+  <sub>Built by <a href="https://www.browsersolver.com?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=antibot-detection-api">BrowserSolver</a>. Examples are released under the MIT license.</sub>
 </p>
